@@ -33,21 +33,7 @@ LinkedIn: [Juan Guillermo Partida](https://www.linkedin.com/in/juan-guillermo-pa
 
 ---
 
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juangpartida&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
----
-
-### Top Languages
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juangpartida&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### Extras
+### Interests
 <p align="center">
   <img src="https://img.shields.io/badge/Arsenal%20FC-DB0007?style=for-the-badge&logo=arsenal&logoColor=white" />
   <img src="https://img.shields.io/badge/Anime-F85D3D?style=for-the-badge&logo=funimation&logoColor=white" />
